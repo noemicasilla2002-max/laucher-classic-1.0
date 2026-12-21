@@ -2,6 +2,8 @@
 
 Launcher para BlackBerry Classic Q20.
 
+[Descargar APK](https://github.com/noemicasilla2002-max/laucher-classic-1.0/releases/latest/download/laucher-classic-1.0.apk)
+
 This is a Java launcher project targeting Android Runtime API 18 (minimum API 15).
 Its interface is built with platform `View` classes and a small XML root layout;
 it does not use Jetpack, AndroidX, or APIs introduced after Android 4.3.
